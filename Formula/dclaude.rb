@@ -1,8 +1,8 @@
 class Dclaude < Formula
   desc "Run Claude Code and Codex inside Docker with same-path mounts"
   homepage "https://github.com/stanislavkozlovski/dclaude"
-  url "https://github.com/stanislavkozlovski/dclaude/releases/download/v0.1.112/dclaude-v0.1.112.tar.gz"
-  sha256 "5bfd53fc9f916d33e09edcf096987be56897182c0f0457927f2b84b918a4ebd9"
+  url "https://github.com/stanislavkozlovski/dclaude/releases/download/v0.1.113/dclaude-v0.1.113.tar.gz"
+  sha256 "a2cb291d8a9be74863d371254cccbecf5251496ba5e3dfc3c0f4033c9dc9a23a"
   license :cannot_represent
 
   def install
